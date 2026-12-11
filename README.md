@@ -1,6 +1,6 @@
 # AHCI-R
 
-**Adaptive Hybrid Congestion Index — Revised**
+**Adaptive Hybrid Congestion Index (Revised)**
 
 An experimental Active Queue Management (AQM) algorithm, a deterministic C++20 network simulator, and a web-based interface for examining congestion control decisions at packet and control-interval level.
 
